@@ -26,7 +26,7 @@
 
 - **在线直接玩**（手机只是看，操作要键盘）：https://stan-hypnos.github.io/wuming-daoke/
 - **itch.io**（英文页，可直接内嵌试玩）：https://stan-hypnos.itch.io/wuming-daoke
-- **本地玩**：下载 `index.html`，双击。没了。
+- **本地玩**：[下载 `index.html`](../../releases/latest)（就在 Release 附件里），双击。没了。
 
 ![开局](screenshots/title.png)
 
