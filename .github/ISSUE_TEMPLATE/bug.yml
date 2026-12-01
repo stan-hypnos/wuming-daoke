@@ -1,0 +1,61 @@
+name: 🐛 报错 / 卡死 / 玩不下去
+description: 游戏崩了、卡住了、某一步明明该赢却死了——都报在这里
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        报错之前先确认一件事：**同一个问题在 https://stan-hypnos.github.io/wuming-daoke/ 上能不能复现**。能复现就继续填，不能复现多半是本机文件坏了，重下一次 `index.html` 就好。
+
+  - type: dropdown
+    id: how
+    attributes:
+      label: 你是怎么玩到这个 bug 的
+      options:
+        - 在线试玩（GitHub Pages）
+        - 本地双击 index.html
+        - itch.io 网页版
+        - 其它
+    validations:
+      required: true
+
+  - type: input
+    id: env
+    attributes:
+      label: 浏览器和系统
+      placeholder: 例：Chrome 131 / macOS 15.2；或 Safari 18 / iPhone 15
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 从哪一关、哪个职业开始，按了哪些键。越具体越好，能一次复现的问题修得最快。
+      placeholder: |
+        1. 选刺客，难度苦战
+        2. 进第 3 关（军营）
+        3. 站在火盆旁按 F 普攻
+        4. 这时画面卡住不动
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期待发生什么，实际发生了什么
+      placeholder: |
+        期待：普攻正常结算，敌人掉血
+        实际：画面冻结，按什么键都没反应
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截图 / 存档 / 报错信息（可选）
+      description: 截图直接拖进来。按 F12 打开浏览器控制台的红色报错也很有用。
+      render: text
+    validations:
+      required: false

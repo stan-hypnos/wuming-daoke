@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 聊聊这游戏（玩法、感想、求助）
+    url: https://github.com/stan-hypnos/wuming-daoke/discussions
+    about: 不确定算不算 bug、想聊思路、想问怎么打，都去 Discussions，不用开 Issue。

@@ -1,0 +1,40 @@
+name: 💡 玩法 / 平衡 / 内容建议
+description: 哪个职业太废、哪个 Boss 太赖、想要什么新东西
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先看一眼 [Discussions](https://github.com/stan-hypnos/wuming-daoke/discussions) 里有没有人提过同样的点子，有的话去那条下面跟一句比新开一条更有用。
+
+        **说清楚"哪里不好玩"，比说"加点新职业"有用得多。** 前者我能改，后者我只能猜。
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 这是哪一类
+      options:
+        - 平衡性（某职业/词缀/敌人过强或过弱）
+        - 玩法机制（某套系统不好玩、有更好的做法）
+        - 内容（新职业、新场景、新事件、新结局）
+        - 体验（键位、可读性、提示、手机操作）
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 现在哪里让你不舒服
+      placeholder: |
+        例：长兵在第 5 关之后基本没法打——势一断就变步兵，而后期杂兵一轮能打掉两段势，断了根本攒不回来。
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你希望它变成什么样（可选）
+      description: 有想法就写，没有也行——"这里不好玩"本身就是有效信息。
+    validations:
+      required: false
